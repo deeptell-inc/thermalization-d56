@@ -1,0 +1,29 @@
+56 rules outside q0,r,Tn,Tp = 54 rules with S1<->a2 swapped: True
+q0: ('q0p', 'a2') ('q0p', 'S1')  r differs only by {('r', 'S1'): ('Tn', 'm')}
+states reading S1: ['Tp', 'r']
+d 56
+b1,b2 -0.0755596851720267 -0.0545728637687079
+R=1 n=1 dim=50 J=10 equal lengths True: exact -0.05527636 product formula -0.05527636
+R=1 n=2 dim=300 J=12 equal lengths True: exact -0.05717519 product formula -0.05717519
+R=1 n=3 dim=1750 J=14 equal lengths True: exact -0.05830769 product formula -0.05830769
+R=2 n=1 dim=90 J=18 equal lengths True: exact -0.06000431 product formula -0.06000431
+R=2 n=2 dim=525 J=21 equal lengths True: exact -0.06050801 product formula -0.06050801
+R=2 n=3 dim=3000 J=24 equal lengths True: exact -0.06074076 product formula -0.06074076
+R=3 n=1 dim=140 J=28 equal lengths True: exact -0.06174946 product formula -0.06174946
+R=3 n=2 dim=800 J=32 equal lengths True: exact -0.06173202 product formula -0.06173202
+R=0 n=10 J=13 avg -0.059488 limit -0.065066 (L+1)*diff 0.078
+R=0 n=30 J=33 avg -0.063262 limit -0.065066 (L+1)*diff 0.061
+R=0 n=100 J=103 avg -0.064552 limit -0.065066 (L+1)*diff 0.053
+R=0 n=300 J=303 avg -0.064899 limit -0.065066 (L+1)*diff 0.051
+R=1 n=10 J=28 avg -0.060355 limit -0.059820 (L+1)*diff -0.008
+R=1 n=30 J=68 avg -0.060406 limit -0.059820 (L+1)*diff -0.021
+R=1 n=100 J=208 avg -0.060073 limit -0.059820 (L+1)*diff -0.027
+R=1 n=300 J=608 avg -0.059913 limit -0.059820 (L+1)*diff -0.029
+R=3 n=10 J=64 avg -0.060521 limit -0.057196 (L+1)*diff -0.057
+R=3 n=30 J=144 avg -0.058965 limit -0.057196 (L+1)*diff -0.065
+R=3 n=100 J=424 avg -0.057852 limit -0.057196 (L+1)*diff -0.070
+R=3 n=300 J=1224 avg -0.057430 limit -0.057196 (L+1)*diff -0.072
+R=6 n=10 J=133 avg -0.060306 limit -0.056072 (L+1)*diff -0.085
+R=6 n=30 J=273 avg -0.058366 limit -0.056072 (L+1)*diff -0.092
+R=6 n=100 J=763 avg -0.056946 limit -0.056072 (L+1)*diff -0.096
+R=6 n=300 J=2163 avg -0.056387 limit -0.056072 (L+1)*diff -0.098

@@ -1,0 +1,16 @@
+lemma 3, 3,000 tag systems: {'halt': 2171, 'null': 807, None: 22}
+lemma 4, 40 branches, 20 outer cells: long-time average -0.02593, (b1+b2)/2 = -0.02469, L*difference -0.031; largest N*||M|| between branches 0.126 <= 6
+lemma 4, 40 branches, 40 outer cells: long-time average -0.02531, (b1+b2)/2 = -0.02469, L*difference -0.028; largest N*||M|| between branches 0.126 <= 6
+lemma 4, 40 branches, 80 outer cells: long-time average -0.02500, (b1+b2)/2 = -0.02469, L*difference -0.026; largest N*||M|| between branches 0.126 <= 6
+lemma 4, 40 branches, 160 outer cells: long-time average -0.02484, (b1+b2)/2 = -0.02469, L*difference -0.025; largest N*||M|| between branches 0.126 <= 6
+lemma 1, all 5^8 first cells + blank tail: {'M': 238124, 'work space': 55912, 'D': 18464, 'q0': 78125}
+lemma 1, 100,000 random branches: {'D': 54467, 'work space': 20643, 'Pl': 7670, 'M': 12482, 'q0': 4738}
+lemma 2, u=111 gamma=0.01: exact without / at most with the work space event 0.29955 / 0.35332, bound 1.00000 at K0=6; simulation 0.2970 ± 0.0317 (5 seeds of 200)
+lemma 2, u=111 gamma=0.001: exact without / at most with the work space event 0.04001 / 0.04689, bound 0.63686 at K0=8; simulation 0.0390 ± 0.0114 (5 seeds of 200)
+lemma 2, u=111 gamma=0.0001: exact without / at most with the work space event 0.00415 / 0.00485, bound 0.10986 at K0=9; simulation 0.0067 ± 0.0149 (5 seeds of 30)
+lemma 2, u=10111 gamma=0.01: exact without / at most with the work space event 0.86097 / 0.86291, bound 1.00000 at K0=5; simulation 0.8350 ± 0.0421 (5 seeds of 200)
+lemma 2, u=10111 gamma=0.001: exact without / at most with the work space event 0.51929 / 0.51965, bound 1.00000 at K0=7; simulation 0.5030 ± 0.0231 (5 seeds of 200)
+lemma 2, u=10111 gamma=0.0001: exact without / at most with the work space event 0.13269 / 0.13273, bound 0.85583 at K0=12; simulation 0.1933 ± 0.0925 (5 seeds of 30)
+lemma 2, u=10111 gamma=1e-06: exact without / at most with the work space event 0.00165 / 0.00165, bound 0.02408 at K0=14; 
+lemma 2, u=10111 gamma=1e-08: exact without / at most with the work space event 0.00002 / 0.00002, bound 0.00047 at K0=15; 
+
